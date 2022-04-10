@@ -1,6 +1,6 @@
 
 
-![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.001.png)
+![](https://user-images.githubusercontent.com/13600763/162629980-12c81253-4ce9-4601-8e64-b6075cb2bdbc.png)
 
 ***Rover Agenda***
 
@@ -58,14 +58,14 @@ Our planning and development process utilized the Scrum Agile methodology, a com
 
 
 
-![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.002.png)
+![](https://user-images.githubusercontent.com/13600763/162629981-1db771fd-f4f8-4261-8a79-008c8661880a.png)
 # **Project Trello Pipeline** 
 Our project pipeline was organized into a series of stages, with each stage having a feature that was entered into the Github Issues tracker.   Issues were moved from stage to stage until they were eventually closed.
 
 1. To-Do - The current list of features that we are focusing on during a particular sprint
 1. In Progress - Features that are actively claimed by a developer on the team and are currently under development
 1. Finished - Features that have been reviewed and are now complete
-# **Screenshots![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.003.jpeg)**
+# **Screenshots![](https://user-images.githubusercontent.com/13600763/162629982-23ac4c08-1607-47a7-9e4d-ef935ec02ccc.jpeg)**
 # **The Login Page**
 This is the first page users see when they open the app. From here, users may input their login credentials and tap the “LOG IN” button to navigate to the home page. 
 
@@ -73,19 +73,20 @@ Users may also select the “Sign in With Facebook” button, which will direct 
 
 First time users can tap the “Sign Up” button at the bottom to switch to the sign up page. If a user has forgotten their password, the user may tap the “Forgot Password” button to go to the forgot password page.
 
-**The Sign Up Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.004.png)**
+**The Sign Up Page![](https://user-images.githubusercontent.com/13600763/162629983-19d549fa-630d-47a9-a885-0ef60eb4a5d1.png)**
 
 On this page, first- users may sign up to create an account and join Rover Agenda. After inputting all their information, users sign up by tapping the “Register” button at the bottom. If they have input information correctly, they will directly navigate to the home page. Each user’s account information is stored in the backend.  
 
-**The Reset Password Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.005.png)**
+**The Reset Password Page![](https://user-images.githubusercontent.com/13600763/162629984-dd55eb62-278c-4db2-b09c-dade640f3b69.png)**
 
 On this page, users may type in their email address to reset their password. An email with a password reset link will be sent to the given email address.
 
-**The Flyout Menu![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.006.jpeg)**
+
+**The Flyout Menu![](https://user-images.githubusercontent.com/13600763/162629985-234f0433-c52e-4da7-ac33-6c956f4a2468.jpeg)**
 
 From this menu, accessed through the hamburger icon in the upper left corner, users may navigate to any other page within the app. Users are also able to log out through the menu by tapping the “Log Out” button at the bottom of the menu.
 
-**The Schedule Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.007.jpeg)**
+**The Schedule Page![](https://user-images.githubusercontent.com/13600763/162629986-c8f10c78-8fbb-4b53-a5d9-e51e684c8d60.jpeg)**
 
 The schedule page allows users to see what classes they have on each day of the week. Each class includes the course name, block number, room number, and teacher, and spans the duration of the class. Users are able to view their classes for different weeks by using the dropdown calendar in the top left corner of the screen.
 
@@ -93,33 +94,33 @@ Classes can be edited by clicking on the individual class blocks. Upon doing so,
 
 *(Teacher names are blurred to preserve anonymity.)*
 
-**The Lunch Menu Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.005.png)**
+**The Lunch Menu Page![](https://user-images.githubusercontent.com/13600763/162629984-dd55eb62-278c-4db2-b09c-dade640f3b69.png)**
 
 The lunch menu page lists the lunches offered for every day of the week. Each menu item includes its price and the location it can be purchased from.
 
-**The My Teachers Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.008.jpeg)**
+**The My Teachers Page![](https://user-images.githubusercontent.com/13600763/162629974-cb5a9f49-cef5-4413-b419-e78befb9e225.jpeg)**
 
 A list of all of the user’s teachers is displayed with their emails. You can email a teacher by tapping on the red button, which will open up a form where one can draft an email to the selected teacher. Clicking send opens up the default email app with all information inputted for the user.
 
 *(Teacher names are blurred to preserve anonymity.)*
 
-**The Extracurriculars Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.009.jpeg)**
+**The Extracurriculars Page![](https://user-images.githubusercontent.com/13600763/162629975-38e69ee5-53ca-4c4a-a2a0-de4aafd5e697.jpeg)**
 
 The extracurriculars page shows all of the extracurriculars the user is in, listing the club’s name, room, advisor, and advisor’s email.
 
 *(Teacher names are blurred to preserve anonymity.)*
 
-**The School Calendar Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.010.png)**
+**The School Calendar Page![](https://user-images.githubusercontent.com/13600763/162629976-bb84d93b-bad2-463c-b52d-4f7d179c4bc9.png)**
 
 The calendar page shows a calendar of the current month, with navigation between months possible through the buttons in the top right. Users can select each individual day to see what events occur on each of them. They can also change the calendar view to weekly or daily events using the kebab menu in the top right.
 
-**The Settings Page![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.011.png)**
+**The Settings Page![](https://user-images.githubusercontent.com/13600763/162629977-847175c4-37af-433e-b71a-ebb0b2fc4a74.png)**
 
 The settings page allows users to modify their app by editing their profile and changing their password. Additional resources are also provided, including a bug reporting system, our privacy policy, and frequently asked questions.
 
 **App Logo**
 
-![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.012.png)![](Aspose.Words.1e856eac-4595-406d-b2a9-164e4965d41f.013.png)
+![](https://user-images.githubusercontent.com/13600763/162629978-c8c84bb6-2aaa-4b6b-a554-31c023ce70b0.png)![](https://user-images.githubusercontent.com/13600763/162629979-031b359c-9352-4f44-91e1-a240898c8b1f.png)
 
 The application icon is based off of the Easton logo, as the app is catered towards the students of Easton Area High School. The image of the rover in the center of the icon is a simplified version of the Easton rover, making it easier to read as an app icon. 
 
