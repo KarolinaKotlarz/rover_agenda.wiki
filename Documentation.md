@@ -1,6 +1,6 @@
 # ***Rover Agenda***
 
-![](https://user-images.githubusercontent.com/13600763/162629980-12c81253-4ce9-4601-8e64-b6075cb2bdbc.png)
+![](https://cdn.discordapp.com/attachments/893655948651003935/986020753071820800/icon.png)
 
 ## **Documentation**
 
