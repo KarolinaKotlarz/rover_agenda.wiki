@@ -171,7 +171,7 @@ IDE for developing applications in C#.
 **Additional Software Components**
 
 # **References**
-- https://github.com/KarolinaKotlarz/rover\_agenda
+- https://github.com/KarolinaKotlarz/rover_agenda
 - “FBLA-PBL.” *FBLA-PBL*, [www.fbla-pbl.org/](http://www.fbla-pbl.org/).
 - <https://www.fbla-pbl.org/fbla/competitive-events/>
 
